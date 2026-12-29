@@ -1,9 +1,9 @@
 {
   "name": "hardhat",
   "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
   "license": "MIT",
   "devDependencies": {
-    "hardhat": "^2.8.0"
+    "hardhat": "^3.25.0"
   }
 }
